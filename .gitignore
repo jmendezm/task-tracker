@@ -1,0 +1,4 @@
+/vendor/
+/bin/
+tasks.json
+task-cli
